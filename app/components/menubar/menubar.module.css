@@ -1,0 +1,16 @@
+.listyle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    font-size: 25px;
+    padding: 20px;
+    /* background-color: rgb(85, 7, 7); */
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    width: 80%;
+}
+.listyle li:hover{
+    color: yellow;
+}
+
